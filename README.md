@@ -10,3 +10,5 @@ My own corner of the *Internet*, where you can see pigs fly, just as the *Intern
 
 ## Licence
 IDK, I am new into making websites
+
+Thanks for reading <)
