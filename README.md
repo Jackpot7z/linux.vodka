@@ -9,6 +9,6 @@ My own corner of the *Internet*, where you can see pigs fly, just as the *Intern
 - **Because I want it to exist**
 
 ## Licence
-IDK, ff someone could guide me into this, I will really appreciate it-
+IDK, If someone could guide me into this, I will really appreciate it-
 
 Thanks for reading <)
