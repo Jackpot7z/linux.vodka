@@ -8,7 +8,20 @@ My own corner of the *Internet*, where you can see pigs fly, just as the *Intern
 - To showcase some cool shit
 - **Because I want it to exist**
 
-## Licence
-IDK, If someone could guide me into this, I will really appreciate it-
+## == I'am Using GitHub Under Protest ==
 
-Thanks for reading <)
+This project is currently hosted on GitHub.  This is not ideal; GitHub is a
+proprietary, trade-secret system that is not Free and Open Souce Software
+(FOSS).  I am deeply concerned about using a proprietary system like GitHub
+to develop my Open-Source web page.  I urge you to read about the
+[Give up GitHub](https://GiveUpGitHub.org) campaign from
+[the Software Freedom Conservancy](https://sfconservancy.org) to understand
+some of the reasons why GitHub is not a good place to host web page repos.
+
+Here it is the [Codeberg repo](https://sfconservancy.org)
+
+I do not consent to GitHub's use of this project's code in Copilot.
+
+## Licence
+
+See LICENCE.md
