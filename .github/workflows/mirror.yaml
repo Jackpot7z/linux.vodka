@@ -17,7 +17,7 @@ jobs:
           fetch-depth: 0
 
       - name: Mirror Repository
-        uses: cssnr/mirror-repository-action@master
+        uses: cssnr/mirror-repository-action@88d4b42dd35b6ef2ddf79e6940d92912ac0cf49d
         with:
           host: https://codeberg.org
           owner: SIXAXIS
