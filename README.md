@@ -18,7 +18,7 @@ to develop my Open-Source web page.  I urge you to read about the
 [the Software Freedom Conservancy](https://sfconservancy.org) to understand
 some of the reasons why GitHub is not a good place to host web page repos.
 
-Here it is the [Codeberg repo](https://sfconservancy.org)
+Here it is the [Codeberg repo](https://sfconservancy.org) and the radicle [Radicle repo](https://radicle.network/nodes/iris.radicle.network/rad%3Az3EjmqY2cQQyDwWmmA3DWRphSTtby) (rad:z3EjmqY2cQQyDwWmmA3DWRphSTtby)
 
 I do not consent to GitHub's use of this project's code in Copilot.
 
