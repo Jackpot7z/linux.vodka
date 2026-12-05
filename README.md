@@ -25,3 +25,5 @@ I do not consent to GitHub's use of this project's code in Copilot.
 ## Licence
 
 This project is licensed under an [MIT LICENSE](LICENSE).
+Third-party fonts included in this project are licensed separately.
+See [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES) for details.
