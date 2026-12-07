@@ -14,12 +14,13 @@
 }
 
 body{
-    text-align: center ;
+    text-align: justify;
+    text-align-last: left;
     font-family: 'RussischSansLight';
     font-weight: 600;
     font-style: normal;
     color: white;
-    margin: 0;
+    margin: 2px;
 }
 
 body a {
@@ -32,11 +33,37 @@ body a:hover {
     text-decoration-thickness: 3px;
 }
 
+main{
+    text-align: center;
+    margin: 400px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+presentation{
+    text-align: left;
+    font-size: 25px;
+}
+
+footer{
+    text-align: center;
+    margin: 400px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+bookmarks{
+    text-align: left;
+}
+
 img {
     display: block;
     max-width: 100%;
     height: auto;
 }
+
+
+
 .pig {
     margin: 30px auto 0;
     width: 1200px;
